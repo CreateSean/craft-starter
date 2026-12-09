@@ -37,6 +37,7 @@ fieldLayouts:
 fs: userGuide
 handle: userGuide
 name: 'User Guide'
+propagationMethod: all
 sortOrder: 2
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

@@ -1,9 +1,11 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - 475a351b-2442-4767-8ab6-1b39216d0c61 # User Guide
+  -
+    uid: 475a351b-2442-4767-8ab6-1b39216d0c61 # User Guide
 handle: userGuide
 maxAuthors: 1
+minAuthors: 1
 name: 'User Guide'
 propagationMethod: all
 siteSettings:

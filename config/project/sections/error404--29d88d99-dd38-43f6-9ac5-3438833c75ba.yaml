@@ -1,22 +1,17 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - b312d78c-b490-46da-aeff-70a1be5a5505 # Error 404
+  -
+    uid: b312d78c-b490-46da-aeff-70a1be5a5505 # Error 404
 handle: error404
 maxAuthors: 1
+minAuthors: 1
 name: 'Error 404'
 previewTargets:
   -
-    __assoc__:
-      -
-        - label
-        - 'Primary entry page'
-      -
-        - urlFormat
-        - '{url}'
-      -
-        - refresh
-        - '1'
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   1a78d395-d81a-4b77-8da7-30a49123bbee: # English

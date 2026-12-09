@@ -1,22 +1,17 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - 5bca37e0-a30f-48fd-9fde-3105fb9d9738 # Notice Bar
+  -
+    uid: 5bca37e0-a30f-48fd-9fde-3105fb9d9738 # Notice Bar
 handle: noticeBar
 maxAuthors: 1
+minAuthors: 1
 name: 'Notice Bar'
 previewTargets:
   -
-    __assoc__:
-      -
-        - label
-        - 'Primary entry page'
-      -
-        - urlFormat
-        - '{url}'
-      -
-        - refresh
-        - '1'
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   1a78d395-d81a-4b77-8da7-30a49123bbee: # English

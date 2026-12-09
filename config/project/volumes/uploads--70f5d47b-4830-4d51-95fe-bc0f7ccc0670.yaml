@@ -66,6 +66,7 @@ fieldLayouts:
 fs: uploads
 handle: uploads
 name: Uploads
+propagationMethod: all
 sortOrder: 1
 titleTranslationKeyFormat: null
 titleTranslationMethod: site

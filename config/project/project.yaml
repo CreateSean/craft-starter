@@ -1,4 +1,4 @@
-dateModified: 1772739494
+dateModified: 1796832378
 elementSources:
   craft\elements\Entry:
     -
@@ -188,7 +188,7 @@ plugins:
   ckeditor:
     edition: standard
     enabled: true
-    schemaVersion: 5.0.0.1
+    schemaVersion: 5.6.0.0
   contact-form:
     edition: standard
     enabled: true
@@ -220,7 +220,7 @@ plugins:
   knock-knock:
     edition: standard
     enabled: true
-    schemaVersion: 1.1.1
+    schemaVersion: 1.1.3
   minify:
     edition: standard
     enabled: true
@@ -296,5 +296,5 @@ system:
   live: true
   name: $SITE_NAME
   retryDuration: null
-  schemaVersion: 5.9.0.8
+  schemaVersion: 5.12.0.2
   timeZone: America/Toronto

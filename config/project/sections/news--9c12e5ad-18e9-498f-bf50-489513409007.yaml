@@ -1,22 +1,17 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - 51b9c3fc-be2a-4ef3-9f2c-66372327c604 # News
+  -
+    uid: 51b9c3fc-be2a-4ef3-9f2c-66372327c604 # News
 handle: news
 maxAuthors: 1
+minAuthors: 1
 name: News
 previewTargets:
   -
-    __assoc__:
-      -
-        - label
-        - 'Primary entry page'
-      -
-        - urlFormat
-        - '{url}'
-      -
-        - refresh
-        - '1'
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   1a78d395-d81a-4b77-8da7-30a49123bbee: # English

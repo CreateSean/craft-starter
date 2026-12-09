@@ -1,22 +1,17 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - c166cd47-6f64-49e0-b33d-6aceadb3fcc3 # Fragments
+  -
+    uid: c166cd47-6f64-49e0-b33d-6aceadb3fcc3 # Fragments
 handle: fragments
 maxAuthors: 1
+minAuthors: 1
 name: Fragments
 previewTargets:
   -
-    __assoc__:
-      -
-        - label
-        - 'Primary entry page'
-      -
-        - urlFormat
-        - '{url}'
-      -
-        - refresh
-        - '1'
+    label: 'Primary entry page'
+    refresh: '1'
+    urlFormat: '{url}'
 propagationMethod: all
 siteSettings:
   1a78d395-d81a-4b77-8da7-30a49123bbee: # English
